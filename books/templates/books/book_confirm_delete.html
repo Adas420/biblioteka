@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<body>
+<h1>Usuń książkę</h1>
+
+<p>Czy na pewno chcesz usunąć "{{ object }}"?</p>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Usuń</button>
+</form>
+
+<a href="{% url 'books:list' %}">Anuluj</a>
+</body>
+</html>
